@@ -93,7 +93,19 @@ transform: translateY(-12px);
   background: #f0f8ff;
   background-image: url(https://as1.ftcdn.net/v2/jpg/05/20/38/54/1000_F_520385451_8gq1fdUjGJcMNf2dPIqcyUUWgsHG3WTa.jpg);
 }
-
+.course h2{
+  background: rgb(243, 235, 147);          
+  color: #08365c;               
+  padding: 10px 20px;        
+  border-radius: 10px;        
+  display: inline-block;    
+  margin-bottom: 20px;   
+  border:2px solid white ;
+  font-size:600; 
+}
+.course h2:hover{
+  background-color: #e845ba;
+}
    .course-card {
   background: #7cdfec;
   border-radius: 10px;
