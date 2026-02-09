@@ -1,0 +1,298 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-image: url(https://static.vecteezy.com/system/resources/previews/000/665/552/original/vector-pixel-art-cupcakes-seamless-pattern.png);
+      background-repeat: repeat;
+      background-size: contain;
+}
+    
+    nav a {
+      color: rgb(17, 27, 172);
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .enroll-btn {
+  background: #2d328b;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.enroll-btn:hover {
+  background: #9c3d8f;
+}
+
+    .head {
+      margin-top:20px;
+      text-align: center;
+  padding: 50px;
+      background-color: rgb(236, 248, 244);
+      background-image: radial-gradient(circle, #d586c4 2px, transparent 1px);
+    background-size: 25px 25px;
+
+    }
+    
+
+     h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    .head p {
+      font-size: 1.2em;
+      color: #555;
+    }
+                .container {
+  background-color: rgb(199, 133, 166);
+  padding: 20px;             
+  margin: 30px auto;          
+  max-width: 700px;          
+  border-radius: 12px;        
+  background-image: radial-gradient(circle, #f1e4ef 2px, transparent .6px);
+  background-size: 40px 40px;
+   
+}
+.container :hover{
+border-radius: 12px;
+transform: translateY(-12px); 
+  box-shadow: 0 12px 24px rgba(20, 18, 18, 0.2);
+  border: 5px solid #eff9f1; 
+}
+
+.intro {
+  text-align: center;        
+}
+.intro h2 {
+  margin-bottom: 20px;
+  font-size: 2em;
+  color: #333;
+}
+
+.intro p {
+  line-height: 1.6;          
+  font-size: 1.1em;
+  color: #222;
+  margin: 0 auto;
+  max-width: 650px;           
+}
+   
+    .footer-links a {
+  color: rgb(72, 3, 3);
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer-socials {
+  margin-top: 8px;
+  font-size: 1.2em;
+}
+
+    .course {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f0f8ff;
+  background-image: url(https://as1.ftcdn.net/v2/jpg/05/20/38/54/1000_F_520385451_8gq1fdUjGJcMNf2dPIqcyUUWgsHG3WTa.jpg);
+}
+
+   .course-card {
+  background: #7cdfec;
+  border-radius: 10px;
+  box-shadow: 10 40px 80px rgba(139, 39, 116, 0.1);
+  padding: 50px;
+  width:380px;
+  transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+.course-card:hover{
+    background-color: rgb(204, 241, 144);
+
+}
+
+/*the effect i wantedddd*/
+.course-card:hover {
+  transform: translateY(-12px); 
+  box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+  border: 2px solid #85ab87; 
+}
+
+
+/*pashapashi rakhlam*/
+.course-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+
+h3:hover{
+    color: #14e625;
+}
+
+nav {
+  position: fixed;   
+  top: 0;            
+  left: 0;
+  width: 100%;       
+  background: #fff;  
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+  z-index: 1000;    
+}
+#features {
+  background: #cfd8df;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+#features h2 {
+  margin-bottom: 30px;
+  color: #9a2121;
+}
+
+.features-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.feature-card {
+  background: #ebe2e2;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 250px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+  background-color: #8a1313;
+}
+
+#testimonials {
+  background: #bc92be;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+#testimonials h2 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.testimonials-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.testimonial-card {
+  background: #faafe4;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+}
+
+.testimonial-card .avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.testimonial-card .quote {
+  font-style: italic;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.testimonial-card .rating {
+  color: rgb(55, 34, 77);
+  font-size: 1.2em;
+}
+
+li{
+  color:#993209;
+  font-size: large;
+}
+section {
+  scroll-margin-top: 80px;
+}
+button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  background: #70076b;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover {
+  background: #e39dd9;
+}
+html {
+  scroll-behavior:smooth;
+}
+@media (max-width: 768px) {
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    margin: 5px;
+  }
+}
+
+#contact {
+  background-color: #f4fc99;   
+  padding: 30px;
+  text-align: center;
+  border-radius: 15px;         
+  max-width: 500px;            
+  margin: 40px auto;           
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+  font-family: 'Comic Sans MS', cursive, sans-serif; 
+}
+
+#contact h2 {
+  font-size: 28px;             
+  color: #ff6600;             
+  margin-bottom: 20px;
+}
+
+#contact input, 
+#contact textarea {
+  width: 90%;                
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;         
+  border: 1px solid #ccc;
+  font-size: 14px;           
+}
+
+#contact button {
+  background-color: #ff9900;
+  color: white;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 10px;        
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#contact button:hover {
+  background-color: #e68a00;
+}

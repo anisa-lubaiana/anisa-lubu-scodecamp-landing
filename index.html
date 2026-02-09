@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeCamp</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #fffffd;
+    background-image: radial-gradient(circle, #e50db6 2px, transparent 1px);
+    background-size: 25px 25px;
+        
+    }
+    nav {
+        background-color: #dcf17a;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        font-family:Verdana, Geneva, Tahoma, sans-serif
+    }
+    h1{
+        background-color:rgb(254, 254, 237);
+        color:rgb(42, 46, 46);
+        font-family: Arial, sans-serif;
+        font-weight: 100;
+        text-align: center;
+    }
+    form {
+        background-color: #f9f9f9;
+        width: 400px;
+        height: 400px;
+        margin: 50px auto ;
+        padding: 45px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(233, 4, 4, 0.1);
+        background : linear-gradient(to bottom,#b2f35e,#f3e870);
+        align-items: center;
+    }
+    input[type="text"], input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        border: 1px solid #f9f0f0;
+        border-radius: 6px;
+    }
+    input[type="submit"] {
+        background-color: #7fe17b;
+        border: none;
+        padding: 10px;
+        width: 100%;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+input[type="email"], input[type="email"] {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        border: 1px solid #f9f0f0;
+        border-radius: 6px;
+    }
+    input[type="submit"]:hover {
+        background-color: #ea3baa;
+    }
+    h1,h3{
+        margin: 0;
+    padding: 0;
+    }
+    ::placeholder{
+        color:rgb(15, 178, 15);
+    }
+    
+</style>
+</head>
+<body>
+    
+    <nav>
+        <a href =#home.html ><img src ="code-camp-img.jpg" alt="codecamp"  width="120" height="100"></a>
+        <h2> Lubu's CodeCamp</h2>
+        <a href="home.html">HOMEPAGE</a>
+    </nav>
+    <h1> Log in or Sign up </h1>
+   <form>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username" required>
+            <label for="password">Password:</label>
+            <input type = "email" id = "email" name="email" placeholder="Enter you email ( axsefnei435@gmail.com)" required>
+            <label for ="email" >Email:</label>
+            <input type="password" id="password" name="password" min="8" placeholder="Enter your password" required>
+            <input type ="checkbox" id="remember" name="remember" value="remember">Remember me <br><br><br>
+            <input type="submit" value="Login">
+ </form>
+</body>
+</html>
