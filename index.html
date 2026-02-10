@@ -69,6 +69,28 @@ input[type="email"], input[type="email"] {
     ::placeholder{
         color:rgb(15, 178, 15);
     }
+    .homepage-link {
+    display: inline-block;
+    background-color: #ff4081;  
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.homepage-link:hover {
+    background-color: #e91e63; 
+    transform: scale(1.1);       /* makes it pop out */
+}
+
+.click-it {
+    font-size: 0.9em;
+    color: yellow;               /* highlight "Click it!" */
+    margin-left: 5px;
+}
+
     
 </style>
 </head>
@@ -77,8 +99,9 @@ input[type="email"], input[type="email"] {
     <nav>
         <a href =#home.html ><img src ="code-camp-img.jpg" alt="codecamp"  width="120" height="100"></a>
         <h2> Lubu's CodeCamp</h2>
-        <a href="home.html">HOMEPAGE</a>
+        <a href="home.html" class="homepage-link">HOMEPAGE <span class="click-it">(Click it!)</span></a>
     </nav>
+    <section class="body">
     <h1> Log in or Sign up </h1>
    <form>
             <label for="username">Username:</label>
@@ -90,5 +113,6 @@ input[type="email"], input[type="email"] {
             <input type ="checkbox" id="remember" name="remember" value="remember">Remember me <br><br><br>
             <input type="submit" value="Login">
  </form>
+ </section>
 </body>
 </html>
